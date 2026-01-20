@@ -2,4 +2,4 @@
 
 ***
 
-The result of running "ip addr" in the Kali Linux VM
+The result of running "ip addr" in the Kali Linux VM.
