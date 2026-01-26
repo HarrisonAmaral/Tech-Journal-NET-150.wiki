@@ -4,7 +4,7 @@ In this lab I built a small simulated network, and tested it via the ping comman
 # Commands/Instructions
 ### Switch
 Can function as the center of a star topology. Several devices can be connected to a switch, which directs packets to the their destination location.
-### ping (IP address)
+### ping 192.168.3.200
 Pings the requested IP address, which if the ping succeeded, a reply will be received.
 # Screenshots
 Completed lab with my name above (below)
