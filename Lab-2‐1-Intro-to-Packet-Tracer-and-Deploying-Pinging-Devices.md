@@ -2,7 +2,7 @@
 In this lab I built a small simulated network, and tested it via the ping command.
 
 # Commands/Instructions
-## Switch
+### Switch
 Can function as the center of a star topology. Connects several devices at one location, that then reroutes packets to correct device/location.
 # Screenshots
 Completed lab with my name above (Below)
