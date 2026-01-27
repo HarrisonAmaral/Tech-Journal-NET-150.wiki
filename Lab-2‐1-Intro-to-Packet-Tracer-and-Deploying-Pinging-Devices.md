@@ -7,7 +7,7 @@ Can function as the center of a star topology. Several devices can be connected 
 ### ping 192.168.3.200
 Pings the requested IP address. Like how sonar functions, packets are sent to the designated IP, and if they reach the location, a reply will be received, confirming connection.
 # Screenshots
-Completed lab with my name above (below)
+### Completed lab with my name above. (below)
 <img width="603" height="376" alt="Lab2-1" src="https://github.com/user-attachments/assets/8ec12194-5b58-4a3c-83ac-46baa4268039" />
-Test
+### PC1 pinged from PC0, resulting in 4 packets being sent and 4 packets being received, confirming connection. (below)
 <img width="418" height="324" alt="Lab2-1 2" src="https://github.com/user-attachments/assets/9817713b-0c0a-4376-936b-5a223b793fd4" />
