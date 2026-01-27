@@ -1,5 +1,5 @@
 # Overview
-In this lab I built a small simulated network, and tested it via the ping command.
+In this lab I built a small simulated network consisting of PCs and switches. I used the simulated network to test the _ping_ command to ensure the network was properly connected.
 
 # Commands/Instructions
 ### Switch
