@@ -9,3 +9,5 @@ Pings the requested IP address. Like how sonar functions, packets are sent to th
 # Screenshots
 Completed lab with my name above (below)
 <img width="603" height="376" alt="Lab2-1" src="https://github.com/user-attachments/assets/8ec12194-5b58-4a3c-83ac-46baa4268039" />
+Test
+<img width="418" height="324" alt="Lab2-1 2" src="https://github.com/user-attachments/assets/9817713b-0c0a-4376-936b-5a223b793fd4" />
