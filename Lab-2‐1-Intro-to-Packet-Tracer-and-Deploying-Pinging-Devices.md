@@ -11,7 +11,9 @@ Simulates a desktop in the packet tracer environment. Useful to ensure in theory
 ### Copper Straight-Through
 Simulates a copper cable connecting two devices. In this lab, they were used between a _PC_ and _Switch_, the cable functions as an Ethernet cable.
 ### Copper Cross-Over
-Simulates a copper cable connecting two devices. In this lab, one was used between two _Switches_, functioning as a gigabit Ethernet cable
+Simulates a copper cable connecting two devices. In this lab, one was used between two _Switches_, functioning as a gigabit Ethernet cable.
+### Desktop
+The simulated desktop for devices including one such as _PCs_. Can be used to simulate several tasks that could involve the network, such as _pinging_, VPNs, and email.
 # Screenshots
 ### Completed lab. (below)
 <img width="603" height="376" alt="Lab2-1" src="https://github.com/user-attachments/assets/8ec12194-5b58-4a3c-83ac-46baa4268039" />
