@@ -17,7 +17,7 @@ The simulated desktop for devices including one such as _PCs_. Can be used to si
 ### Command Prompt
 The simulated command prompt found on the _desktop_, which can be used to simulate running commands on a device. Used to test the _ping_ command.
 # Screenshots
-### Completed lab. (below)
+### Completed lab (below)
 <img width="603" height="376" alt="Lab2-1" src="https://github.com/user-attachments/assets/8ec12194-5b58-4a3c-83ac-46baa4268039" />
 
 ### PC1 pinged from PC0, resulting in 4 packets being sent and 4 packets being received, confirming connection. (below)
