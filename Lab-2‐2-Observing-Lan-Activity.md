@@ -1,5 +1,7 @@
 # Overview
 # Commands/Instructions
+### Default Gateway
+192.168.1.250?
 # Troubleshooting
 ### Kali Linux VM Wouldn't Log In
 * Doubled the RAM and processors available to the VM: Did not work
