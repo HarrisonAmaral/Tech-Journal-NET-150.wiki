@@ -8,7 +8,8 @@ An identifying address for network devices that is set by the manufacturer.
 # Questions
 ### What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
 The MAC address of my workstation is 08:00:27:e8:4a:db, and the MAC address of the Default Gateway Router is 00:00:5e:00:01:ca.
-### Compare the source/destination MAC address with the MAC addresses captured above.  Are they the same or different? Discuss why they are the same or different.
+### Compare the source/destination MAC address with the MAC addresses captured above. Are they the same or different? Discuss why they are the same or different.
+The MAC addresses are the same. The workstation MAC address is the same since I the lab was done using the same device throughout, so the device sending the pings never changed. The destination MAC address stayed the same since the workstation does not have a direct connection to www.timeslive.co.za, and so it data must be transported through multiple place, which requires it starts at the default gateway.
 # Troubleshooting
 ### Kali Linux VM Wouldn't Log In
 * Doubled the RAM and processors available to the VM: Did not work
