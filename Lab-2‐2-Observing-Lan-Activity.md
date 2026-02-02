@@ -13,7 +13,9 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 # Troubleshooting
 ### Kali Linux VM Wouldn't Log In
 * Doubled the RAM and processors available to the VM: Did not work
-* Reinstalled the VM: Worked
+* Reinstalled
+<img width="416" height="529" alt="SiteIP" src="https://github.com/user-attachments/assets/58cf50d7-4afe-4c53-b477-57d6a0023713" />
+ the VM: Worked
 ### Couldn't Run Wireshark .EXE
 * Kali Linux has a pre-installed version of Wireshark, which can be run as an app: Worked
 # Screenshots
