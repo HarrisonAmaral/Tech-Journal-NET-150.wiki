@@ -18,6 +18,7 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### Couldn't Run Wireshark .EXE
 * Kali Linux has a pre-installed version of Wireshark, which can be run as an app: Worked
 # Screenshots
+
 ### The MAC address of the default gateway, the destination of the ping (red)
 ### The MAC address of the workstation, the source of the request ping (blue)
 <img width="505" height="353" alt="MACRequest" src="https://github.com/user-attachments/assets/a106562c-d4fc-46c4-8b64-a863b91fd109" />
@@ -29,6 +30,6 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### The IP address of www.timeslive.co.za (red)
 <img width="416" height="529" alt="SiteIP" src="https://github.com/user-attachments/assets/7764d9da-8904-4816-8204-491b7f6b25ff" />
 
-###
-###
+### The MAC address of the default gateway, the destination of the ping, since the packet must be sent through the default gateway to then travel to end destination (red)
+### The MAC address of the workstation, the source of the request ping (blue)
 <img width="505" height="385" alt="TimesLiveRequest" src="https://github.com/user-attachments/assets/12c92354-7820-4654-adad-cc441cb4e7ca" />
