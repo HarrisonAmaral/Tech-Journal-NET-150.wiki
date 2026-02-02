@@ -1,10 +1,12 @@
 # Overview
 # Commands/Instructions
 ### Default Gateway
-192.168.1.250?
+The IP address of the default gateway is 192.168.1.250
+### MAC Address
+An identifying address for network devices that is set by the manufacturer.
 # Questions
 ### What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
-I don't know, I suck at reading page after page, and I also can't listen to a lecture and take notes at the same time. I a learn by doing, you teach by assigning texts and giving lectures. I need to not just pass this course, but excel. I am a cybersecurity major.
+The MAC address of my workstation is 08:00:27:e8:4a:db, and the MAC address of the Default Gateway Router is 00:00:5e:00:01:ca.
 # Troubleshooting
 ### Kali Linux VM Wouldn't Log In
 * Doubled the RAM and processors available to the VM: Did not work
