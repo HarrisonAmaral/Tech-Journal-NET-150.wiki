@@ -2,7 +2,7 @@
 In Lab 2-2 we pinged devices and used Wireshark to view the source and destination of the request and response packets from those pings.
 # Commands/Instructions
 ### Default Gateway
-The IP address of the default gateway is 192.168.1.250
+The IP address of the default gateway is 192.168.1.250. The default gateway is the default location where packets are sent to so they can they be sent outside of the local network.
 ### MAC Address
 An identifying address for network devices that is set by the manufacturer.
 # Questions
@@ -17,3 +17,4 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### Couldn't Run Wireshark .EXE
 * Kali Linux has a pre-installed version of Wireshark, which can be run as an app: Worked
 # Screenshots
+<img width="505" height="353" alt="MACRequest" src="https://github.com/user-attachments/assets/a106562c-d4fc-46c4-8b64-a863b91fd109" />
