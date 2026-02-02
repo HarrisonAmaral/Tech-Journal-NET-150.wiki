@@ -20,3 +20,6 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### The MAC address of the default gateway, the destination of the ping (red)
 ### The MAC address of the workstation, the source of the ping (blue)
 <img width="505" height="353" alt="MACRequest" src="https://github.com/user-attachments/assets/a106562c-d4fc-46c4-8b64-a863b91fd109" />
+
+###
+<img width="506" height="350" alt="MACResponse" src="https://github.com/user-attachments/assets/e612fba5-47c0-4c7e-bbbf-db9db9cc8090" />
