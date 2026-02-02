@@ -14,7 +14,6 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### Kali Linux VM Wouldn't Log In
 * Doubled the RAM and processors available to the VM: Did not work
 * Reinstalled
-<img width="416" height="529" alt="SiteIP" src="https://github.com/user-attachments/assets/58cf50d7-4afe-4c53-b477-57d6a0023713" />
  the VM: Worked
 ### Couldn't Run Wireshark .EXE
 * Kali Linux has a pre-installed version of Wireshark, which can be run as an app: Worked
@@ -26,3 +25,8 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 ### The MAC address of the workstation, the destination of the response ping (red)
 ### The MAC address of source of the response ping, not the origin of the packet, but the last device necessary to deliver the packet (blue)
 <img width="506" height="350" alt="MACResponse" src="https://github.com/user-attachments/assets/e612fba5-47c0-4c7e-bbbf-db9db9cc8090" />
+### The IP address of www.timeslive.co.za (red)
+<img width="416" height="529" alt="SiteIP" src="https://github.com/user-attachments/assets/7764d9da-8904-4816-8204-491b7f6b25ff" />
+###
+###
+<img width="505" height="385" alt="TimesLiveRequest" src="https://github.com/user-attachments/assets/12c92354-7820-4654-adad-cc441cb4e7ca" />
