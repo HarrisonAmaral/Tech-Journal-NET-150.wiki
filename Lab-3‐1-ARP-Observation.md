@@ -13,7 +13,10 @@ The only ARP request I find related to pinging 8.8.8.8 is my workstation sending
 
 # Screenshots
 
-The MAC address of the pinged gateway, the destination of the ping (red)
+The MAC address of the gateway, the destination of the ping (red)
 
-The MAC address of the workstation, the source of the request ping (blue)
+The MAC address of the workstation, the source of the ping (blue)
 <img width="858" height="391" alt="Deliverable1" src="https://github.com/user-attachments/assets/6bbf07c6-b78d-4002-8f18-16f8bbaa5b9d" />
+
+(red)
+<img width="859" height="390" alt="Deliverable2" src="https://github.com/user-attachments/assets/dc95e3f3-d219-4460-9e3c-1f818d56874e" />
