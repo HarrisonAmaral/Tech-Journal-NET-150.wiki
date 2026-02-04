@@ -24,5 +24,5 @@ The MAC address of the gateway (red)
 <img width="859" height="390" alt="Deliverable2" src="https://github.com/user-attachments/assets/dc95e3f3-d219-4460-9e3c-1f818d56874e" />
 
 ### Deliverable 4
-
+<img width="846" height="94" alt="Deliverable4" src="https://github.com/user-attachments/assets/6e8f3dbd-875a-4101-bba1-1065247e0bb8" />
 ### Deliverable 5
