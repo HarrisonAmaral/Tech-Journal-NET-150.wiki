@@ -22,17 +22,21 @@ The MAC addresses are the same. The workstation MAC address is the same since I 
 The MAC address of the default gateway, the destination of the ping (red)
 
 The MAC address of the workstation, the source of the request ping (blue)
+
 <img width="505" height="353" alt="MACRequest" src="https://github.com/user-attachments/assets/a106562c-d4fc-46c4-8b64-a863b91fd109" />
 
 The MAC address of the workstation, the destination of the response ping (red)
 
 The MAC address of source of the response ping, not the origin of the packet, but the last device necessary to deliver the packet (blue)
+
 <img width="506" height="350" alt="MACResponse" src="https://github.com/user-attachments/assets/e612fba5-47c0-4c7e-bbbf-db9db9cc8090" />
 
 The IP address of www.timeslive.co.za (red)
+
 <img width="416" height="529" alt="SiteIP" src="https://github.com/user-attachments/assets/7764d9da-8904-4816-8204-491b7f6b25ff" />
 
 The MAC address of the default gateway, the destination of the ping, since the packet must be sent through the default gateway to then travel to end destination (red)
 
 The MAC address of the workstation, the source of the request ping (blue)
+
 <img width="505" height="385" alt="TimesLiveRequest" src="https://github.com/user-attachments/assets/12c92354-7820-4654-adad-cc441cb4e7ca" />
