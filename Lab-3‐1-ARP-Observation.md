@@ -20,5 +20,9 @@ The MAC address of the workstation, the source of the ping (blue)
 <img width="858" height="391" alt="Deliverable1" src="https://github.com/user-attachments/assets/6bbf07c6-b78d-4002-8f18-16f8bbaa5b9d" />
 
 ### Deliverable 2
-(red)
+The MAC address of the gateway (red)
 <img width="859" height="390" alt="Deliverable2" src="https://github.com/user-attachments/assets/dc95e3f3-d219-4460-9e3c-1f818d56874e" />
+
+### Deliverable 4
+
+<img width="846" height="94" alt="Deliverable4" src="https://github.com/user-attachments/assets/5ecf426b-5df7-404c-98c6-bd44539b18fb" />
