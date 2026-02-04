@@ -3,8 +3,4 @@ In this lab we observed ping requests from the the sides of the sender and recei
 
 # Instructions/Commands
 
-# Notes
-
-
-
 # Screenshots
