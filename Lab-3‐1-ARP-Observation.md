@@ -24,5 +24,5 @@ The MAC address of the gateway (red)
 <img width="859" height="390" alt="Deliverable2" src="https://github.com/user-attachments/assets/dc95e3f3-d219-4460-9e3c-1f818d56874e" />
 
 ### Deliverable 4
-
+ARP requests between my workstation in the other student's workstation
 <img width="846" height="94" alt="Deliverable4" src="https://github.com/user-attachments/assets/5ecf426b-5df7-404c-98c6-bd44539b18fb" />
