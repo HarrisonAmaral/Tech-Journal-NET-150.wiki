@@ -1,2 +1,7 @@
+# Overview
+In this lab we messed with router to router network communication, which included adding new PCs devices to the network, alongside setting their IPs and masks.
+# Commands/Instructions
 ### Static Routes
-Routers can ping other routers, but not the networks on those routers. You need to have the addresses of those subnetworks already set in the router.
+Routers cannot find uncontacted network devices since it does not know which router has the devices. You need to have the addresses of those network devices manually set in the router so it knows where to go.
+### Subnet Masks
+The subnet mask but be set on **ALL** devices, meaning both the router and devices attached must have the correct mask.
