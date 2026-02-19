@@ -15,4 +15,4 @@ Used to connect PCs directly to a router.
 <img width="500" height="69" alt="image" src="https://github.com/user-attachments/assets/714dc613-6395-4f10-900b-97d8c5c90522" />
 ^ Router IP
 <img width="353" height="87" alt="image" src="https://github.com/user-attachments/assets/07034dfc-6f41-4380-96df-b94ee0d3dfcb" />
-^ Pinging a device connect via the router, first ping is the ARP requst
+^ Pinging a device connect via the router, first ping is the ARP request
