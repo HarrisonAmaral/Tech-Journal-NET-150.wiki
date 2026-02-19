@@ -16,4 +16,4 @@ The subnet mask but be set on **ALL** devices, meaning both the router and devic
 
 <img width="987" height="432" alt="image" src="https://github.com/user-attachments/assets/52d5658a-35af-4cc5-b45c-d8529b3252ff" />
 
-<img width="979" height="427" alt="image" src="https://github.com/user-attachments/assets/b86f7406-c2a2-4d26-bf97-9de35cbb344b" />
+<img width="624" height="153" alt="image" src="https://github.com/user-attachments/assets/c004d411-279f-4e0c-8277-76118049316b" />
