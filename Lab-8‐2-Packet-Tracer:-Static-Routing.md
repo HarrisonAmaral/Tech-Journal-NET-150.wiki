@@ -1,4 +1,5 @@
 # Overview
+In this lab I set and utilized static routes in packet tracer, which demonstrated how routers require routes to determine the routing path for destinations on other subnets.
 
 # Commands/Instructions
 ### show ip route
