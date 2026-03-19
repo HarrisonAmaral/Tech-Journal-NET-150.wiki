@@ -9,7 +9,7 @@ Command, traces the route a packet takes to the desired IP address.
 The amount of hops a packet can do before it's discarded.
 
 ### Traceroute How?
-Traceroute sends packet with increasing longer TLL. After each packet is discarded, it returns the IP of where it landed. For example, traceroute sends out a packet with ttl = 1, and so the packet is discarded after the first hop, and returns that destination. Traceroute continues increasing the ttl, giving it the IP of the second, third, etc.
+Traceroute sends packets with an increasingly larger TLL. After each packet reaches its maximum hops and is discarded, it returns the IP address of where it landed. For example, traceroute sends out a packet with TTL = 1, and so the packet is discarded after the first hop, and returns that destination. Traceroute continues increasing the TTL, giving it the hop IP addresses of the second, third, and so on hops. Traceroute then uses those IP addresses to determine the route. 
 
 # Screenshots
 Captured Traceroute packets in Wireshark
