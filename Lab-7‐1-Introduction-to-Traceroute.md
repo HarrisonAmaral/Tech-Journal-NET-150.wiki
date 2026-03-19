@@ -5,10 +5,10 @@ In this lab I used Wireshark to analyze how Traceroute determines the path of ro
 ### tracert (IP address)
 Command, traces the route a packet takes to the desired IP address.
 
-### Time to Live (TTL)
+### Time To Live (TTL)
 The amount of hops a packet can do before it's discarded.
 
-### Traceroute how?
+### Traceroute How?
 Traceroute sends packet with increasing longer TLL. After each packet is discarded, it returns the IP of where it landed. For example, traceroute sends out a packet with ttl = 1, and so the packet is discarded after the first hop, and returns that destination. Traceroute continues increasing the ttl, giving it the IP of the second, third, etc.
 
 # Screenshots
