@@ -24,7 +24,7 @@ SalesEast visible to West Router V
 
 <img width="453" height="28" alt="image" src="https://github.com/user-attachments/assets/1d8dbaac-26fb-4a47-809d-2b0bbe605fd0" />
 
-SalesEast visible to West Router V
+FinanceWest visible to East Router V
 
 <img width="438" height="29" alt="image" src="https://github.com/user-attachments/assets/7018e6a4-61a1-423d-a319-ee99940b9892" />
 
