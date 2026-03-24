@@ -16,9 +16,11 @@ In this lab I set and utilized static routes in packet tracer, which demonstrate
 
 <img width="654" height="156" alt="image" src="https://github.com/user-attachments/assets/3a42527d-bfa1-4dd9-ba61-4d18c54ff7a9" />
 
-FinanceEast visible to West Router
+FinanceEast visible to West Router V
 
 <img width="466" height="27" alt="image" src="https://github.com/user-attachments/assets/981f93f2-96bf-4803-82ed-cff5fb8b25b2" />
+
+
 
 <img width="453" height="28" alt="image" src="https://github.com/user-attachments/assets/1d8dbaac-26fb-4a47-809d-2b0bbe605fd0" />
 
