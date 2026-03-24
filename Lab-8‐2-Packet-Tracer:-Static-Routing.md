@@ -28,6 +28,6 @@ FinanceWest visible to East Router V
 
 <img width="438" height="29" alt="image" src="https://github.com/user-attachments/assets/7018e6a4-61a1-423d-a319-ee99940b9892" />
 
-SalesEast visible to West Router V
+SalesWest visible to East Router V
 
 <img width="441" height="12" alt="image" src="https://github.com/user-attachments/assets/3b87df7a-e7ef-49f9-9a80-c27ec34cf9f3" />
