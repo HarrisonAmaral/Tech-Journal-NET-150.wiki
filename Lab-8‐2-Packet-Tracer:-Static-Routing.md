@@ -20,10 +20,14 @@ FinanceEast visible to West Router V
 
 <img width="466" height="27" alt="image" src="https://github.com/user-attachments/assets/981f93f2-96bf-4803-82ed-cff5fb8b25b2" />
 
-
+SalesEast visible to West Router V
 
 <img width="453" height="28" alt="image" src="https://github.com/user-attachments/assets/1d8dbaac-26fb-4a47-809d-2b0bbe605fd0" />
 
+SalesEast visible to West Router V
+
 <img width="438" height="29" alt="image" src="https://github.com/user-attachments/assets/7018e6a4-61a1-423d-a319-ee99940b9892" />
+
+SalesEast visible to West Router V
 
 <img width="441" height="12" alt="image" src="https://github.com/user-attachments/assets/3b87df7a-e7ef-49f9-9a80-c27ec34cf9f3" />
