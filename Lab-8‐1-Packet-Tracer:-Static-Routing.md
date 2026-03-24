@@ -3,7 +3,13 @@ In this lab I set and utilized static routes in packet tracer, which demonstrate
 
 # Commands/Instructions
 ### show ip route
-Written in CLI at the bottom level. Lists the routes.
+**Command**, written in CLI at the bottom level. Lists the routes.
+
+### ip route (network IP #1) (Subnet mask) (network IP #2)
+
+**Network IP #1:** The destination being searched for. If looking for this IP, do hop to network IP #2
+
+**Network IP #1:** The destination to hop to to reach network IP #1
 
 ### Static Routes
 Routers cannot find uncontacted network devices since it does not know which router has the devices. You need to have the addresses of those network devices manually set in the router so it knows where to go.
