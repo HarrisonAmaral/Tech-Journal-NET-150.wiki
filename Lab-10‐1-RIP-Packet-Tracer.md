@@ -11,7 +11,7 @@ Activates router config mode.
 
 Specifies the version.
 
-### **network (IP Address)**
+### **network (IP Address)** a
 
 Specifies the network address.
 
