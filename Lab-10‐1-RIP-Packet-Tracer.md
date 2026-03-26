@@ -3,15 +3,15 @@
 
 # Commands/Instructions
 
-### **router rip**
+### router rip
 
 Activates router config mode.
 
-### **version 2**
+### version 2
 
 Specifies the version.
 
-### **network (IP Address)** a
+### network (IP Address)
 
 Specifies the network address.
 
