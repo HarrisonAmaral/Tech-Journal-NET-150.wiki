@@ -3,7 +3,8 @@ In this lab I look at the TCP and HTTP packets sent between a server and laptop 
 
 # Commands/Instructions
 
-
+### NVRAM Save
+Config tab in router, saves the connections.
 
 # Screenshots
 
