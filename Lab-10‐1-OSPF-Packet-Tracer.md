@@ -3,7 +3,17 @@ In this lab we set up OSPF for routers,
 
 # Commands/Instructions
 
+### router ospf 1
+Command used to enter router configure mode for OSPF.
 
+### network (network address) (wildcard mask) (area)
+Command used to set a route.
+
+### Wildcard mask
+The invert of a subnet mask. (e.g. subnet of 255.255.255.0 is wildcard of 0.0.0.255)
+
+### OSPF Cost
+The cost of the route, lower number means a lower cost.
 
 # Screenshots
 
