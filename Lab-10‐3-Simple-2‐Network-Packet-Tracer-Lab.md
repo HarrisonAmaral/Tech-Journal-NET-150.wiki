@@ -3,6 +3,9 @@ In this lab I look at the TCP and HTTP packets sent between a server and laptop 
 
 # Commands/Instructions
 
+### Simulation Mode
+View each hop of packets sent. Good for seeing the exact path that a packet takes.
+
 ### NVRAM Save
 Config tab in router, saves the connections.
 
