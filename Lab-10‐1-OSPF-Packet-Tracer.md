@@ -1,5 +1,5 @@
 # Overview
-In this lab we set up OSPF for routers, 
+In this lab we set up OSPF for router in packet tracer and look at the resulting routing tables. 
 
 # Commands/Instructions
 
