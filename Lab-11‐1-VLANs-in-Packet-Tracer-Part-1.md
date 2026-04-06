@@ -12,13 +12,13 @@ Devices are connected based on logical connections instead of physical ones. Sys
 
 <img width="680" height="396" alt="image" src="https://github.com/user-attachments/assets/a729440a-456d-4ed0-ab75-0ce641840e31" />
 
-### Setting the VLAN for each access port
+### Setting the VLAN for each access port on the switch
 
 <img width="685" height="320" alt="image" src="https://github.com/user-attachments/assets/aa7bb9a1-de7d-48c5-9fc7-d34041d4a259" />
 
-### Setting 
-<img width="685" height="320" alt="image" src="https://github.com/user-attachments/assets/ecce3480-f5fd-4368-925e-70886de0e8ba" />
+### Setting the the VLANs acceptable on the trunked links
 
+<img width="685" height="419" alt="image" src="https://github.com/user-attachments/assets/0efd7479-ba2c-40d4-9bdd-6301614b24bd" />
 
 ### VLAN in Packet Tracer without a router
 
