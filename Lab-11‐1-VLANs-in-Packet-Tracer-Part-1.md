@@ -10,6 +10,6 @@ Devices are connected based on logical connections instead of physical ones. Sys
 
 # Screenshots
 
-### Steps to set up OSPF
+### VLAN in Packet Tracer without a router
 
-<img width="570" height="281" alt="image" src="https://github.com/user-attachments/assets/0f87395c-4ac8-4eb2-9030-42a1c2c45a7a" />
+<img width="457" height="378" alt="image" src="https://github.com/user-attachments/assets/43fcb640-c995-4340-9cfc-6315fd571a14" />
