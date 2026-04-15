@@ -6,15 +6,18 @@
 
 # Screenshots
 
-### WiFi router's Setup interface: GUI > Setup > Basic Setup
+### Screenshot #1
 
-<img width="854" height="798" alt="image" src="https://github.com/user-attachments/assets/b70e6af4-756b-47b7-a9ad-670705b5340c" />
+<img width="427" height="237" alt="image" src="https://github.com/user-attachments/assets/11898265-ebbe-4912-874b-81612c023156" />
 
-### WiFi router's Wireless interface: GUI > Wireless > Basic Wireless Settings
+### Screenshot #2
 
-<img width="668" height="279" alt="image" src="https://github.com/user-attachments/assets/671a0f0c-07dc-4d8e-870a-998d0091cdf9" />
+<img width="697" height="682" alt="image" src="https://github.com/user-attachments/assets/f1c5be31-4efc-4680-999f-f385a1a16c52" />
 
-### WiFi router's Wireless Security interface: GUI > Wireless > Wireless Security
+### Screenshot #3
 
-<img width="673" height="223" alt="image" src="https://github.com/user-attachments/assets/cee06da4-b16c-41d8-be82-0e0d2750042e" />
+<img width="702" height="680" alt="image" src="https://github.com/user-attachments/assets/ebcbbedf-6123-49c9-9a52-464ed7b25048" />
+
+### The steps gone through to setup a WLAN
+
 
