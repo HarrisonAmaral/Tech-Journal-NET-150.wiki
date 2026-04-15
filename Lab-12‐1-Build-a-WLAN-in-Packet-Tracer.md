@@ -5,7 +5,7 @@ In this lab I built a WLAN so laptops could wirelessly connect to a web server.
 
 ### Video steps taken to set up the wireless webserver access
 
-https://drive.google.com/drive/folders/15ylgK30uqW4iS8DrMYMCg3HZHEoHL3zz?usp=sharing
+[Video](https://drive.google.com/file/d/1vQQZGXY2BXqf9bqfI5vA-EamxgunDVo_/view?usp=sharing)
 
 # Screenshots
 
