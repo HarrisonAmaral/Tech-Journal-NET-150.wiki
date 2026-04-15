@@ -1,8 +1,11 @@
 # Overview
+In this lab I built a WLAN so laptops could wirelessly connect to a web server.
 
 # Commands/Instructions
 
+### Video steps taken to set up the wireless webserver access
 
+https://drive.google.com/drive/folders/15ylgK30uqW4iS8DrMYMCg3HZHEoHL3zz?usp=sharing
 
 # Screenshots
 
@@ -17,7 +20,3 @@
 ### Screenshot #3
 
 <img width="702" height="680" alt="image" src="https://github.com/user-attachments/assets/ebcbbedf-6123-49c9-9a52-464ed7b25048" />
-
-### The steps gone through to setup a WLAN
-
-
