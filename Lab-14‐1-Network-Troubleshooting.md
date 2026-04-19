@@ -11,6 +11,23 @@ Follow a packet to find where it fails. Great way to determine the rough area of
 
 Check sections of the network to deduce where the problem lies. Good way determine the issue in a large network with many parts and sections.
 
+# Steps
+
+### Challenge 1
+
+Checked if both laptops could ping the router, telling me the switches weren’t the problem
+
+Checked the router’s configurations, where nothing wrong caught my attention
+
+Checked Foster laptop’s configurations, where nothing wrong caught my attention
+
+Checked Skiff laptop’s configurations, where the empty default gateway caught my attention
+
+Set the default gateway
+
+Tested a ping between the laptops, which resulted in a successful ping
+
+
 # Screenshots
 
 ### Challenge 1
