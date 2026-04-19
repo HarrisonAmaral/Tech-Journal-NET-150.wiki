@@ -27,6 +27,49 @@ Set the default gateway
 
 Tested a ping between the laptops, which resulted in a successful ping
 
+### Challenge 2
+
+Noticed the cable was marked red, meaning the connection wasn’t working
+
+Check to see if the port was turned on within the router, noticed it was off and unconfigured
+
+Configured the port and turned it on
+
+Tested a ping between the laptops, which resulted in a successful ping
+
+### Challenge 3
+
+Tested pings from PC0 through PC3 to the router, which resulted in failed pings
+
+Checked the routers port connections, which I noticed were swapped
+
+Unwired the rewired the cables to be attached to the proper ports
+
+Tested pings between the PCs, all of which resulted in successful pings
+
+### Challenge 4
+
+Tested to see how far pings from PC0 and PC1 could make it, both successfully pinged Router2, but failed to ping Router3
+
+Checked Router3’s static routes, and saw that the static route for the network 192.168.10.0 was missing
+
+Added the static route
+
+Tested a ping between the laptops, which resulted in successful pings
+
+### Challenge 5
+
+Tested a ping between Clinic PC1 and Guest Laptop 1, which resulted in a successful ping
+
+Tested a ping between Clinic PC2 and Guest Laptop 2, which resulted in a failed ping
+
+Checked the port connections on the 2nd Floor switch
+
+Noticed the port for Guest Laptop 2 was configured for VLAN 1
+
+Changed the configured VLAN to 20, the correct VLAN for guest laptops
+
+Tested pings between the devices, all of which resulted in successful pings
 
 # Screenshots
 
